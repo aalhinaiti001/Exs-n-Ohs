@@ -5,12 +5,24 @@ import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
+import Portfolio from "./pages/Portfolio";
+import About from "./pages/About";
+import Experience from "./pages/Experience";
+import CompCard from "./pages/CompCard";
+import Videos from "./pages/Videos";
+import Contact from "./pages/Contact";
 
 
 function Router() {
   return (
     <Switch>
       <Route path={"/"} component={Home} />
+      <Route path={"/portfolio"} component={Portfolio} />
+      <Route path={"/about"} component={About} />
+      <Route path={"/experience"} component={Experience} />
+      <Route path={"/comp-card"} component={CompCard} />
+      <Route path={"/videos"} component={Videos} />
+      <Route path={"/contact"} component={Contact} />
       <Route path={"/404"} component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />
