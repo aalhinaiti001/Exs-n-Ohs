@@ -5,6 +5,8 @@ import ProfileSection from "@/components/ProfileSection";
 import PortfolioGrid from "@/components/PortfolioGrid";
 import StatsCard from "@/components/StatsCard";
 import TestimonialCard from "@/components/TestimonialCard";
+import PlaceholderGallery from "@/components/PlaceholderGallery";
+import { AlertCircle } from "lucide-react";
 
 export default function Home() {
   const portfolioItems = [
@@ -85,6 +87,15 @@ export default function Home() {
       {/* Professional Profile */}
       <section className="py-20 md:py-32 bg-gradient-to-b from-background to-secondary/20">
         <div className="container">
+          <div className="mb-12 bg-accent/5 border border-accent/20 rounded-lg p-6 flex gap-4">
+            <AlertCircle size={24} className="text-accent flex-shrink-0 mt-0.5" />
+            <div>
+              <p className="font-medium mb-2">📸 Replace Placeholder Images</p>
+              <p className="text-sm text-foreground/70">
+                Hover over any image in the portfolio grid below to upload your real photos. The site is fully editable—just drag and drop your model photos to replace placeholders.
+              </p>
+            </div>
+          </div>
           <ProfileSection
             name="Alexandra Sterling"
             location="New York, USA"

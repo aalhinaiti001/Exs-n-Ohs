@@ -2,6 +2,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import HeroSection from "@/components/HeroSection";
 import { Play } from "lucide-react";
+import PlaceholderGallery from "@/components/PlaceholderGallery";
+import { AlertCircle } from "lucide-react";
 
 interface VideoItem {
   id: string;
@@ -69,6 +71,33 @@ export default function Videos() {
 
       <section className="py-20 md:py-32">
         <div className="container">
+          <div className="mb-12">
+            <div className="bg-accent/5 border border-accent/20 rounded-lg p-6 mb-8 flex gap-4">
+              <AlertCircle size={24} className="text-accent flex-shrink-0 mt-0.5" />
+              <div>
+                <p className="font-medium mb-2">🎬 Video & Motion Content</p>
+                <p className="text-sm text-foreground/70 mb-3">
+                  Add runway clips, campaign videos, behind-the-scenes content, and GIF-style motion previews. Videos should be muted, loop smoothly, and showcase your professional presence.
+                </p>
+                <p className="text-sm text-foreground/70">
+                  <strong>To add videos:</strong> Replace thumbnail images with screenshots from your videos, then update video URLs in the page code to link to YouTube/Vimeo hosted content.
+                </p>
+              </div>
+            </div>
+
+            <PlaceholderGallery
+              title="Video Content Placeholders"
+              description="Replace these thumbnail images with screenshots from your actual runway clips, campaign videos, and behind-the-scenes content."
+              items={[
+                { id: "1", label: "Fashion Week Runway", category: "Runway presence & movement" },
+                { id: "2", label: "Luxury Brand Campaign", category: "Campaign video highlights" },
+                { id: "3", label: "Behind the Scenes", category: "BTS & professional content" },
+                { id: "4", label: "Editorial Shoot", category: "Editorial motion content" },
+                { id: "5", label: "Beauty Campaign", category: "Beauty brand video" },
+                { id: "6", label: "Runway Show Highlights", category: "Runway compilation" },
+              ]}
+            />
+          </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {videos.map((video, idx) => (
               <div

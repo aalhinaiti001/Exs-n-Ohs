@@ -2,6 +2,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import HeroSection from "@/components/HeroSection";
 import { Download } from "lucide-react";
+import PlaceholderGallery from "@/components/PlaceholderGallery";
+import { AlertCircle } from "lucide-react";
 
 export default function CompCard() {
   const stats = [
@@ -27,6 +29,15 @@ export default function CompCard() {
 
       <section className="py-20 md:py-32">
         <div className="container max-w-4xl">
+          <div className="mb-12 bg-accent/5 border border-accent/20 rounded-lg p-6 flex gap-4">
+            <AlertCircle size={24} className="text-accent flex-shrink-0 mt-0.5" />
+            <div>
+              <p className="font-medium mb-2">📸 Comp Card Photo</p>
+              <p className="text-sm text-foreground/70">
+                Replace the placeholder image with a professional headshot or full-body comp card photo. This should showcase your professional look and be suitable for agency submissions.
+              </p>
+            </div>
+          </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
             {/* Image */}
             <div className="animate-fade-in-up">

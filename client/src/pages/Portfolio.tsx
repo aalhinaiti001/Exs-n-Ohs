@@ -2,6 +2,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import HeroSection from "@/components/HeroSection";
 import PortfolioGrid from "@/components/PortfolioGrid";
+import PlaceholderGallery from "@/components/PlaceholderGallery";
+import { AlertCircle } from "lucide-react";
 
 export default function Portfolio() {
   const portfolioItems = [
@@ -73,6 +75,36 @@ export default function Portfolio() {
 
       <section className="py-20 md:py-32">
         <div className="container">
+          <div className="mb-12">
+            <div className="bg-accent/5 border border-accent/20 rounded-lg p-6 mb-8 flex gap-4">
+              <AlertCircle size={24} className="text-accent flex-shrink-0 mt-0.5" />
+              <div>
+                <p className="font-medium mb-2">📸 Styling Direction: Daring High-Fashion Editorial</p>
+                <p className="text-sm text-foreground/70 mb-3">
+                  Showcase confident, sensual, and powerful imagery across lingerie-inspired, swimwear, runway, beauty, and editorial categories. All images should feel like luxury campaigns and editorial spreads—professional, elegant, and commercially viable.
+                </p>
+                <p className="text-sm text-foreground/70">
+                  <strong>Hover over images to upload your real photos.</strong> See IMAGE_REPLACEMENT_GUIDE.md for detailed styling recommendations.
+                </p>
+              </div>
+            </div>
+
+            <PlaceholderGallery
+              title="Portfolio Categories"
+              description="Replace these placeholder images with your real portfolio photos. Each category should showcase your range and professional appeal."
+              items={[
+                { id: "1", label: "Runway Show", category: "High-fashion runway presence" },
+                { id: "2", label: "Luxury Beauty", category: "Editorial beauty & makeup artistry" },
+                { id: "3", label: "Editorial Feature", category: "Lifestyle & editorial spreads" },
+                { id: "4", label: "Couture Show", category: "Designer runway experience" },
+                { id: "5", label: "Brand Campaign", category: "Commercial & brand partnerships" },
+                { id: "6", label: "Resort Collection", category: "Swimwear & resort wear" },
+                { id: "7", label: "Designer Showcase", category: "Runway versatility" },
+                { id: "8", label: "Makeup Campaign", category: "Beauty brand collaboration" },
+                { id: "9", label: "Fashion Brand", category: "Commercial & lifestyle" },
+              ]}
+            />
+          </div>
           <PortfolioGrid items={portfolioItems} />
         </div>
       </section>
